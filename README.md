@@ -5,11 +5,17 @@ This is a simple command-line based CRUD (Create, Read, Update, Delete) applicat
 🚀 Features
 
 ✅ Create a database and table automatically
+
 ➕ Insert new records
+
 📄 View all records
+
 ✏️ Update specific fields
+
 ❌ Delete records
+
 💾 Persistent storage using SQLite
+
 🛠️ Technologies Used
 
 Python 3
